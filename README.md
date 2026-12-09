@@ -1,8 +1,11 @@
-<img width="1230" height="826" alt="Снимок экрана 2026-12-09 203109" src="https://github.com/user-attachments/assets/e7634fb6-d400-48a7-9ea8-45cec478a07b" />
+
 
 
 # RobloxBoost
-RobloxBoost (ранее RobloxFixed) - fix roblox image
+RobloxBoost (ранее RobloxFixed) - boost roblox fps
+
+<img width="1227" height="808" alt="Снимок экрана 2026-12-09 203902" src="https://github.com/user-attachments/assets/9a329417-2a94-4507-951e-06f2424096a8" />
+
 
 
 **Программа находится в разработке**

@@ -1,3 +1,6 @@
+<img width="1230" height="826" alt="Снимок экрана 2026-12-09 203109" src="https://github.com/user-attachments/assets/e7634fb6-d400-48a7-9ea8-45cec478a07b" />
+
+
 # RobloxBoost
 RobloxBoost (ранее RobloxFixed) - fix roblox image
 

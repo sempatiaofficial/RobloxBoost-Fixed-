@@ -2,6 +2,6 @@ README.md linguist-documentation=false
 README.md linguist-detectable=true
 README.md linguist-language=C#
 
-.gitattributes linguist-detectable=true
-.gitattributes linguist-language=Python
-# --------------------------------------------------------------------------------------------------
+LICENSE linguist-documentation=false
+LICENSE linguist-detectable=true
+LICENSE linguist-language=Python

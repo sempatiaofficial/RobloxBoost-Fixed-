@@ -1,3 +1,6 @@
 README.md linguist-documentation=false
 README.md linguist-detectable=true
 README.md linguist-language=C#
+
+.cs linguist-detectable=true linguist-language=C#
+.py linguist-detectable=true linguist-language=Python

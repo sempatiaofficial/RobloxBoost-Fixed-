@@ -1,0 +1,2 @@
+*.cs linguist-language=C#
+vendor/* linguist-vendored

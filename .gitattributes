@@ -1,2 +1,3 @@
-*.cs linguist-language=C#
-vendor/* linguist-vendored
+README.md linguist-documentation=false
+README.md linguist-detectable=true
+README.md linguist-language=C#
